@@ -2,4 +2,4 @@
 [discord](https://discord.gg/S2AVNNAqca)
 
 
-`fivem://connect/TunisianUnderground.com:30120`
+`fivem`
