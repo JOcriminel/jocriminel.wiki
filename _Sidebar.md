@@ -1,1 +1,0 @@
-[team Speak](ts3server://ip)
