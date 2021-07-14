@@ -1,2 +1,1 @@
-Welcome to the jocriminel wiki!
-**aa**
+Welcome to the sky life rp site official!
